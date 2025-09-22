@@ -1,0 +1,5 @@
+inicio_utc: 2025-09-22T15:33:11Z
+archivos_generados: 1000
+promedio_entre_eventos_ms: 8.960496
+tiempo_generacion_ms: 8977.481
+tiempo_total_ms: 9178.865
